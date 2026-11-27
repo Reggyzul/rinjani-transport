@@ -1,4 +1,4 @@
-export const DEFAULT_WA_NUMBER = '6285964280931';
+export const DEFAULT_WA_NUMBER = '6287860549427';
 
 export const DEFAULT_WA_TEMPLATE = `*Rinjani Transport Lombok*
 ==========================

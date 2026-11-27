@@ -153,7 +153,7 @@ export default function Footer({ onNavClick, lang }: FooterProps) {
                     onClick={() => openWhatsApp()}
                     className="text-sm font-display font-bold text-white hover:text-luxury-gold mt-0.5 block cursor-pointer text-left"
                   >
-                    0859-6428-0931
+                    0878-6054-9427
                   </button>
                 </div>
               </div>
@@ -166,7 +166,7 @@ export default function Footer({ onNavClick, lang }: FooterProps) {
                 <div>
                   <p className="text-[10px] uppercase font-bold text-gray-500">Direct Call</p>
                   <a href={`tel:+${DEFAULT_WA_NUMBER}`} className="font-semibold text-white mt-0.5 block hover:text-luxury-gold">
-                    0859-6428-0931
+                    0878-6054-9427
                   </a>
                 </div>
               </div>

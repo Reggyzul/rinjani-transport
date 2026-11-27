@@ -11,7 +11,7 @@ export const TRANSLATIONS = {
 
     // Top Bar
     topbar_address: "Dusun Karang Ancak Barat, Lombok",
-    topbar_whatsapp: "WhatsApp Fast Response: 0859-6428-0931",
+    topbar_whatsapp: "WhatsApp Fast Response: 0878-6054-9427",
     topbar_service: "Layanan: 24/7 Siap Melayani",
 
     // Hero Section
@@ -94,7 +94,7 @@ export const TRANSLATIONS = {
     step_1_title: "Pilih Armada / Destinasi",
     step_1_desc: "Tentukan jenis kendaraan (Avanza, Innova, Hiace) atau tujuan destinasi wisata yang Anda butuhkan.",
     step_2_title: "Konsultasi & Booking",
-    step_2_desc: "Hubungi WhatsApp kami di 0859-6428-0931 untuk konfirmasi tanggal, jam jemput, dan rute perjalanan.",
+    step_2_desc: "Hubungi WhatsApp kami di 0878-6054-9427 untuk konfirmasi tanggal, jam jemput, dan rute perjalanan.",
     step_3_title: "Nikmati Perjalanan",
     step_3_desc: "Driver kami menjemput tepat waktu di bandara, hotel, atau pelabuhan dan mengantar Anda dengan aman.",
 
@@ -166,7 +166,7 @@ export const TRANSLATIONS = {
 
     // Top Bar
     topbar_address: "Dusun Karang Ancak Barat, Lombok",
-    topbar_whatsapp: "WhatsApp Fast Response: +62 859-6428-0931",
+    topbar_whatsapp: "WhatsApp Fast Response: +62 878-6054-9427",
     topbar_service: "Service: 24/7 Ready to Serve",
 
     // Hero Section
@@ -249,7 +249,7 @@ export const TRANSLATIONS = {
     step_1_title: "Choose Vehicle / Destination",
     step_1_desc: "Select the car (Avanza, Innova, Hiace) or the destination itinerary suitable for your group.",
     step_2_title: "Consult & Confirm",
-    step_2_desc: "Chat with our WhatsApp team at +62 859-6428-0931 to confirm schedule, pick-up time, and location.",
+    step_2_desc: "Chat with our WhatsApp team at +62 878-6054-9427 to confirm schedule, pick-up time, and location.",
     step_3_title: "Enjoy the Journey",
     step_3_desc: "Our friendly driver picks you up on time and drives you comfortably to your destination.",
 
